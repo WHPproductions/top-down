@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://difpu7h1rjt33"]
+
+[ext_resource type="PackedScene" uid="uid://bwnvnoe0rftro" path="res://scenes/hero/hero.tscn" id="1_6t3gf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6t3gf"]
+size = Vector2(41.5, 39.5)
+
+[node name="Dunia" type="Node2D" unique_id=1733873921]
+
+[node name="Hero" parent="." unique_id=2123097593 instance=ExtResource("1_6t3gf")]
+position = Vector2(96, 76)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2031083251]
+offset_left = 176.0
+offset_top = 50.0
+offset_right = 216.0
+offset_bottom = 90.0
+
+[node name="tembok" type="StaticBody2D" parent="." unique_id=272444075]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tembok" unique_id=1274308403]
+position = Vector2(196.25, 71.25)
+shape = SubResource("RectangleShape2D_6t3gf")
